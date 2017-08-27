@@ -1,3 +1,11 @@
 Welcome to the freeloader wiki!
+   
+Here we store some developer specific documentation.
 
-Here we store some developer specific documentation. Get stared by looking at our [workflow](https://github.com/TheSaltySalmon/freeloader/wiki/Workflow).
+***
+
+Whats the freeloader game about? [Read the short brief](https://github.com/TheSaltySalmon/freeloader/wiki/Briefly-about-the-Game).
+   
+Want to get involved? Get started by looking at our [workflow](https://github.com/TheSaltySalmon/freeloader/wiki/Workflow).
+   
+
