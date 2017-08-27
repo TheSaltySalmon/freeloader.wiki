@@ -12,7 +12,7 @@ Issues are created on github to break down chapters into concrete tasks for us d
 
 ## What you should do as a developer
 1. Log into https://waffle.io and pick an issue to work with from the "Ready for development" category. Drag it to the "In progress" category and fill in the necessary info.
-2. Check out a new branch in git after the following convention: `issues/[ISSUE NUMBER]`. if I started working on an issue with the number 64, i would name the new branch `issues/64`. If you want to work with the Unity project then your new branch should be based on the `dev` branch. If you want to design/draw graphics then your issue branch should be based on the `graphics` branch.
+2. Check out a new branch in git after the following convention: `issues/[ISSUE NUMBER]`. if I started working on an issue with the number 64, i would name the new branch `issues/64`. If you want to work with the Unity project then your new branch should be based on the `dev` branch. If you want to design/draw graphics then your issue branch should be based on the `graphics` branch. Need help with branching? [Check this page](https://github.com/TheSaltySalmon/freeloader/wiki/Committing-your-work)
 3. Work on the issue. Commit your work to your issue branch.
 4. When you feel that your issue is done, create a new Pull Request on https://github.com/TheSaltySalmon/freeloader/compare from your issue branch to the dev branch (or the graphics branch if you are a designer).
 5. Someone else in the project needs to review your pull request in order for it to merge with the base branch. So you need to wait for that to happen.
