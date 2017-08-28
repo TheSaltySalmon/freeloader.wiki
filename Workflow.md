@@ -3,7 +3,7 @@ For this reason we use githubs built in `issues` as "a todo list".
 
 We use The online tool https://waffle.io to manage theese issues in an convenient way. This should keep us organized enough :+1: 
 
-# Heres how it works
+# Here's how it works
 ## Chapters
 This game is heavily story based and for that reason it is divided into different "chapters". Each of theese chapters is a major release and should build on top of the previous chapter in the game. 
 
