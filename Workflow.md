@@ -10,6 +10,9 @@ This game is heavily story based and for that reason it is divided into differen
 ## Github issues
 Issues are created on github to break down chapters into concrete tasks for us developers to work with. Theese issues are created by the lead developers that are in charge of the Game's story line. But if a developer wants to implement a cool feature in the game, it is totally ok to create a issue and to start developing it.
 
+## Pull requests
+To minimize bugs and to spread knowledge across the dev team we use pull requests to merge our individual work with the `dev` branch (or `graphics` branch for designers). This is done by creating a `pull request` from our issue branch to the dev/graphics branch. After the pull request has been created then another team member needs to accept that pullrequest. When the pull request has been accepted your work will be added to the dev/graphics branch.
+
 ## What you should do as a developer
 1. Log into https://waffle.io and pick an issue to work with from the "Ready for development" category. Drag it to the "In progress" category and fill in the necessary info.
 2. Check out a new branch in git after the following convention: `issues/[ISSUE NUMBER]`. if I started working on an issue with the number 64, i would name the new branch `issues/64`. If you want to work with the Unity project then your new branch should be based on the `dev` branch. If you want to design/draw graphics then your issue branch should be based on the `graphics` branch. Need help with branching? [Check this page](https://github.com/TheSaltySalmon/freeloader/wiki/Committing-your-work)
